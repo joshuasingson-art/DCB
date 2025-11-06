@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Forgot Account</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section id="post">
+        <div class="container">
+            <form action="recover.php" method="POST">
+                <h1 class="form-title">
+                    <i class="fas fa-user-lock"></i> Recover Your Account
+                </h1>
+
+                
+                <div class="input-box">
+                    <span class="icon-inside"><i class="fas fa-envelope"></i></span>
+                    <input type="email" name="email" placeholder="Registered Email" required>
+                </div>
+
+                
+                <div class="input-box">
+                    <span class="icon-inside"><i class="fas fa-user"></i></span>
+                    <input type="text" name="username" placeholder="Username (optional)">
+                </div>
+
+                
+                <div class="forgot-link">
+                    <a href="login.html"><i class="fas fa-arrow-left"></i> Back to Login</a>
+                </div>
+
+                
+                <button type="submit" class="btn">
+                    <i class="fas fa-paper-plane"></i> Send Recovery Request
+                </button>
+
+                
+                <p>or get help through social platforms</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-google"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </form>
+        </div>
+    </section>
+</body>
+</html>
